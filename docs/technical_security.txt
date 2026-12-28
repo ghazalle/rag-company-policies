@@ -1,0 +1,17 @@
+Company Name: NovaTech Solutions
+Document: IT Security & Technical Guidelines
+Last Updated: June 2026
+
+1. VPN and Network Security
+Employees working remotely (WFH) must ALWAYS connect through the corporate VPN (Cisco AnyConnect) when accessing internal databases, staging servers, or customer data. Using public Wi-Fi (e.g., cafes, airports) without the corporate VPN is strictly prohibited and triggers an automatic security alert.
+
+2. Password & Authentication Policy
+- Passwords must be at least 12 characters long and updated every 90 days.
+- Multi-Factor Authentication (MFA) is mandatory on all company accounts (Email, GitHub, Cloud Consoles).
+
+3. Use of Generative AI Tools (ChatGPT, Claude, etc.)
+- Employees are permitted to use AI tools for drafting general emails, brainstorming, and non-sensitive boilerplate code.
+- STRICTLY PROHIBITED: Pasting customer PII (Personally Identifiable Information), proprietary source code, financial records, or internal API keys into any public AI model. Only the company's private enterprise Azure OpenAI instance is approved for internal data processing.
+
+4. Laptop Replacement & Hardware
+Company-issued laptops are replaced every 4 years. If a laptop is damaged due to employee negligence during WFH, the employee is responsible for paying 50% of the repair cost (capped at 200 JOD).

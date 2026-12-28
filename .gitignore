@@ -1,0 +1,23 @@
+# Secrets & environment
+.env
+.env.*
+!.env.example
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache & build artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Local vector DB / generated data (if large or local-only)
+chroma_db/
+*.sqlite3
+
+# IDE & OS files
+.vscode/
+.DS_Store
+Thumbs.db

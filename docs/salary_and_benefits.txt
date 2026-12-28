@@ -1,0 +1,17 @@
+Company Name: NovaTech Solutions
+Document: Compensation, Payroll & Benefits Policy
+Version: 2.1 (2026)
+
+1. Payroll Schedule
+Salaries are processed and transferred on the 28th of every month. If the 28th falls on a weekend (Friday or Saturday), salaries are transferred on the preceding Thursday.
+
+2. Internet & Home Office Allowance
+- Only employees working in a Hybrid/WFH capacity (excluding employees in probation) receive a monthly internet stipend of 25 JOD.
+- There is a one-time home office setup grant of 150 JOD, which is strictly limited to the Engineering and Data Science departments. (Sales, HR, and Marketing are NOT eligible for the 150 JOD grant).
+
+3. Overtime Policy
+- Non-managerial employees are eligible for overtime pay at a rate of 1.25x on regular working days and 1.5x on weekends or official holidays.
+- Overtime must be pre-approved by the department head. Any unapproved overtime hours will not be compensated.
+
+4. Performance Bonus
+Annual bonuses are distributed in February based on the previous year's performance review. The target bonus is 10% of annual base salary, though the maximum cap is 20% for exceptional ratings.

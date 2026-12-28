@@ -1,0 +1,20 @@
+Company Name: NovaTech Solutions
+Document: Human Resources & Leave Policy
+Last Updated: January 2026
+
+1. Working Hours
+Standard working hours for full-time employees are Sunday to Thursday, from 9:00 AM to 5:00 PM, including a 1-hour lunch break. (Note: Prior to 2025, standard hours were 8:30 AM to 4:30 PM, but this was updated in the 2025 board meeting).
+
+2. Annual Leave
+- Employees with less than 5 years of service are entitled to 14 business days of paid annual leave per year.
+- Employees with 5 years or more of service receive 21 business days of paid annual leave.
+- Annual leave requests must be submitted at least 7 days in advance via the HR portal.
+- Rollover rule: Unused annual leave days up to a maximum of 5 days can be carried over to the next year. Anything above 5 days will be forfeited on December 31.
+
+3. Sick Leave
+- Employees are entitled to 14 days of paid sick leave per year.
+- For sick leave exceeding 2 consecutive days, a medical report signed by an authorized doctor is strictly required.
+- Note: Sick leave cannot be carried over to the next year and cannot be cashed out.
+
+4. Notice Period
+For resignation, employees must provide a 30-day written notice. However, for employees in the Engineering department (Tech Leads and Senior Developers), the required notice period is 60 days.

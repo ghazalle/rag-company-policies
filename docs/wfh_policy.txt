@@ -1,0 +1,17 @@
+Company Name: NovaTech Solutions
+Document: Work From Home (WFH) & Hybrid Policy
+Effective Date: March 2026
+
+1. General Eligibility
+NovaTech operates on a Hybrid work model. All full-time employees who have completed their 3-month probation period are eligible for WFH. Employees still in their probation period must work from the office 5 days a week (Sunday to Thursday).
+
+2. WFH Allowance by Department
+- Engineering & Data Science Teams: Allowed up to 3 days of WFH per week. Tuesday is a mandatory in-office collaboration day for all Engineering staff.
+- Sales & Marketing Teams: Allowed up to 1 day of WFH per week.
+- HR & Operations: Allowed up to 2 days of WFH per week.
+
+3. Core Hours During WFH
+While working remotely, employees must be online and responsive on Slack/Teams during core hours (10:00 AM to 3:00 PM). Even though standard company hours end at 5:00 PM, remote employees have the flexibility to shift their remaining hours as long as core hours are met.
+
+4. Working From Abroad
+Employees are NOT allowed to work from outside Jordan for more than 10 business days per calendar year without explicit written approval from both their direct manager and the CEO. (Warning: Unauthorized international remote work will result in immediate revocation of WFH privileges).
